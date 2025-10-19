@@ -1,0 +1,12 @@
+[
+    {
+        "timestamp": 1672569050123,
+        "device": "sensorA",
+        "value": 45.6
+    },
+    {
+        "timestamp": 1672569060456,
+        "device": "sensorB",
+        "value": 30.2
+    }
+]
